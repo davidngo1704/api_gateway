@@ -286,6 +286,7 @@ public static class RouteParser
             throw new InvalidOperationException($"Invalid path format: {path}. Expected /controller/action");
 
         var controller = segments[0];
+
         var action = segments[1];
 
         if (!string.IsNullOrEmpty(queryPart))
